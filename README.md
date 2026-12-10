@@ -29,3 +29,17 @@ No subir a GitHub:
 - `miramar.db`
 - `exports/`
 - archivos `.log`
+
+## Novedades (diciembre 2026)
+
+- Nuevo diseño: encabezado estilo playa, tarjetas por mes, colores e íconos por concepto y modo oscuro automático.
+- Se quitaron las estadísticas del inicio.
+- Selector de año y vista Tarjetas / Tabla (se recuerda la elección).
+- Tocar un importe abre el gasto para editarlo (la edición guarda el importe tal cual, sin dividir).
+- Aviso previo de cómo se reparte EDEA / Expensas entre dos meses.
+- Subtotal "Bimestre" (equivalente a TOTAL 2 MESES del Excel).
+- Historial plegable con buscador y filtros; confirmación antes de borrar.
+- Importar Excel con ventana y arrastrar y soltar; mensajes de error claros.
+- Datos del departamento en tarjetas con botón para copiar.
+- La descarga del Excel se genera al momento y ya no acumula archivos en `exports/`.
+- Se reemplazó el módulo `cgi` (eliminado en Python 3.13) para que la app siga funcionando en versiones nuevas.
